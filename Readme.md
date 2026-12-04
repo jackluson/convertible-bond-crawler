@@ -258,6 +258,7 @@
 如果遇到感兴趣该项目,欢迎扫描下方微信二维码（anchor_data）,欢迎交流。
 此外欢迎体验个人其他项目：
 
+- [锚点数据](https://anchor-data.cn/)
 - [债券理论价值计算器](https://bond-calculator.anchor-data.cn/)
 - [雪球网增强数据助手](https://chromewebstore.google.com/detail/ndmhfodnpgmmfpcigjkboipnbffjibjg)
 - [套利工具箱](https://github.com/jackluson/arbitrage-toolbox-extension)
